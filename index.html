@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Sistema de Assistência Técnica Grupo </title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Assistência Técnica Grupo </h1>
+<H1>Trabalho de Engenharia</H1>
+    <h2>Grupo:Francisco,Francisca,Gilmar,Eva,Alexandro,</h2>
+</header>
+
+<main>
+
+    <section class="form">
+        <h2>Nova Ordem de Serviço</h2>
+
+        <input type="text" id="cliente" placeholder="Nome do Cliente">
+        <input type="text" id="equipamento" placeholder="Equipamento">
+        <input type="text" id="descricao" placeholder="Descrição do Problema">
+
+        <select id="status">
+            <option value="Em análise">Em análise</option>
+            <option value="Em reparo">Em reparo</option>
+            <option value="Concluído">Concluído</option>
+            <option value="Entregue">Entregue</option>
+        </select>
+
+        <button onclick="adicionarOS()">Cadastrar os dados</button>
+    </section>
+
+    <section>
+        <h2>Ordens de Serviço OD</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Cliente</th>
+                    <th>Equipamento</th>
+                    <th>Descrição</th>
+                    <th>Status</th>
+                    <th>Ações</th>
+                </tr>
+            </thead>
+            <tbody id="tabelaOS"></tbody>
+        </table>
+    </section>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
